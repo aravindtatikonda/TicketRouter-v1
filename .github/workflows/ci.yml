@@ -138,6 +138,6 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/${{ github.repository }}:latest
-            ghcr.io/${{ github.repository }}:${{ github.sha }}
+            ghcr.io/aravindtatikonda/ticketrouter-v1:latest
+            ghcr.io/aravindtatikonda/ticketrouter-v1:${{ github.sha }}
 
